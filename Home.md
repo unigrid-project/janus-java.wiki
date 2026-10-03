@@ -17,5 +17,14 @@ Downloads are on the [Releases page](https://github.com/unigrid-project/janus-ja
 
 ## Your wallet
 
+Janus 2.0.0 shows a wallet: its balance, addresses and history. It does not send, stake or run gridnodes yet.
+
+* [Using your wallet](Using-your-wallet): create, import or restore a wallet, and what the dashboard and the
+  activity list show.
+* [Backing up your wallet](Backing-up-your-wallet): what to keep safe, and what a lost file costs you.
 * [How to reset your wallet](How-to-reset-your-wallet): go back to the start screen to import a different
   wallet, set up again, or return to an earlier wallet.
+
+## When something goes wrong
+
+* [Troubleshooting](Troubleshooting): the messages Janus shows, what they mean, and how to report a problem.
