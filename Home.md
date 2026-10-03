@@ -14,3 +14,8 @@ On Linux, install the `.deb` or `.rpm` with your package manager, or unpack the 
 `install-desktop.sh` in it to add Unigrid to your application menu.
 
 Downloads are on the [Releases page](https://github.com/unigrid-project/janus-java/releases).
+
+## Your wallet
+
+* [How to reset your wallet](How-to-reset-your-wallet): go back to the start screen to import a different
+  wallet, set up again, or return to an earlier wallet.
