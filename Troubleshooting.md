@@ -1,6 +1,6 @@
 # Troubleshooting
 
-This page lists the messages Janus 2.0.0 shows when something goes wrong, what each one means, and what to do.
+This page lists the messages Janus shows when something goes wrong, what each one means, and what to do.
 Find the message in the tables, or start with [Where to look](#where-to-look).
 
 ## Where to look
@@ -110,7 +110,7 @@ To go back to the welcome screen without losing anything, delete the file `walle
 Open an issue at [github.com/unigrid-project/janus-java/issues](https://github.com/unigrid-project/janus-java/issues)
 and say:
 
-- which installer you used. Its file name holds the version, for example `janus-2.0.0-windows-x64.msi`,
+- which installer you used. Its file name holds the version, as in `janus-<version>-windows-x64.msi`,
 - your system and processor,
 - the message from Janus, word for word,
 - the end of `hedgehog.log`, if it has any content.
