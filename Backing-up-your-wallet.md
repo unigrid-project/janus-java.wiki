@@ -6,7 +6,7 @@ one up.
 
 > **⚠️ Warning: your backups are how you reach your coins.**
 >
-> Janus 2.0.0 shows a wallet. It does not send. The private keys of a wallet you imported stay in the
+> Janus shows a wallet. It does not send. The private keys of a wallet you imported stay in the
 > `wallet.dat` or the dump you imported it from, or sealed in the file Janus made from it. Lose those and no
 > program can bring the keys back.
 
