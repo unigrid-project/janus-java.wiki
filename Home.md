@@ -21,7 +21,7 @@ Downloads are on the [Releases page](https://github.com/unigrid-project/janus-ja
 
 ## Your wallet
 
-Janus 2.0.0 shows a wallet: its balance, addresses and history. It does not send, stake or run gridnodes yet.
+Janus shows a wallet: its balance, addresses and history. It does not send, stake or run gridnodes yet.
 
 * [Using your wallet](Using-your-wallet): create, import or restore a wallet, and what the dashboard and the
   activity list show.
