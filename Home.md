@@ -1,6 +1,11 @@
-Welcome to the janus-java wiki!
+# Janus
 
-Janus is the Unigrid Control Center: a desktop frontend to the Hedgehog network and the Unigrid network.
+Janus is the Unigrid Control Center: a desktop application for Linux, macOS and Windows that gives you a
+window on the Unigrid network. It downloads [Hedgehog](https://github.com/unigrid-project/hedgehog/wiki), the
+Unigrid node program, checks it against the Unigrid Foundation's signature, starts it and shows your wallet
+from what it reports, so there is nothing else to install. The current release is 2.0.0:
+[Installing](#installing) below shows how to install it, and [Using your wallet](Using-your-wallet) how to
+create, import or restore a wallet.
 
 ## Installing
 
