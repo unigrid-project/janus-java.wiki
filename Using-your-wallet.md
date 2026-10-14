@@ -1,6 +1,6 @@
 # Using your wallet
 
-Janus 2.0.0 shows your Unigrid wallet: its balance, its addresses and its history. It does not send, stake or
+Janus shows your Unigrid wallet: its balance, its addresses and its history. It does not send, stake or
 run gridnodes yet, so it is a way to look at a wallet and to keep its recovery phrase safe, not yet to spend
 from it. [What Janus does not do yet](#what-janus-does-not-do-yet) lists the rest.
 
@@ -135,7 +135,7 @@ otherwise. The columns are `time,height,txid,kind,amount,addresses`. Janus confi
 ## What Janus does not do yet
 
 The tabs **Gridnodes**, **Domains**, **Proxy** and **Settings** are there but switched off, with the note
-"Coming in a later release". In 2.0.0 Janus cannot:
+"Coming in a later release". Until then, Janus cannot:
 
 - send or receive coins, or stake them,
 - set up, start or vote with gridnodes,
